@@ -10,7 +10,3 @@
 <p align="left">
   <img src="https://streak-stats.demolab.com?user=CairoOliveiraDev&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
 </p>
-
-<p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=CairoOliveiraDev&theme=github-compact&hide_border=true" alt="Contribution graph" />
-</p>
